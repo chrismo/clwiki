@@ -16,7 +16,6 @@ Gem::Specification.new do |s|
   s.description = 'Old, tired, crappy wiki, reborn as a Rails 4+ Engine.'
 
   s.files = Dir['{app,config,db,lib}/**/*', 'LICENSE', 'Rakefile', 'README.rdoc']
-  s.test_files = Dir['test/**/*']
 
   s.add_dependency 'bcrypt', '~> 3.1'
   s.add_dependency 'clindex', '~> 2.0'
